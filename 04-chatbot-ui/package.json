@@ -13,8 +13,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@langchain/core": "^0.3.75",
-    "@langchain/openai": "^0.6.11",
+    "@langchain/core": "^1.1.19",
+    "@langchain/openai": "^1.2.5",
     "@radix-ui/react-slot": "^1.2.3",
     "@tailwindcss/vite": "^4.1.13",
     "ahooks": "^3.9.5",
